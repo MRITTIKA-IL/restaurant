@@ -1,0 +1,16 @@
+body {
+  scroll-behavior: smooth;
+}
+
+.hero {
+  background: url('../assets/images/hero.jpg') center/cover no-repeat;
+  height: 100vh;
+}
+
+.navbar-brand img {
+  margin-right: 8px;
+}
+
+section {
+  padding-top: 80px;
+}
